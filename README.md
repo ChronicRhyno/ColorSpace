@@ -1,10 +1,10 @@
-#$\color{#0E200F}{\text{C}}\color{#FF0000}{\text{ᴏ}}\color{#0E200F}{\text{ʟ}}\color{#00FF00}{\text{ᴏ}}\color{#0000FF}{\text{ʀ}}\colorbox{#0E200F}{\color{#FFFFFF}{\text{Sᴘᴀᴄᴇ}}}$
+# CᴏʟᴏʀSᴘᴀᴄᴇ
 
-**ColorSpace is a framework for developing crypto-stego systems, ciphers, codec models, and other cool things like document provenance models.**
+**ColorSpace is a framework for developing crypto-stego systems, ciphers, codec models, and document provenance models.**
 
-○	My life’s work involves increasing the positive impacts of existing text in human lives.
-○	I call the art of doing so "ꜱᴄʀɪʙTᴏɢʀᴀᴘʜʏ."
-●	CᴏʟᴏʀSᴘᴀᴄᴇ is the ultimate manifestation of that pursuit.
+* My life’s work involves increasing the positive impacts of existing text in human lives.
+* I call the art of doing so "ꜱᴄʀɪʙTᴏɢʀᴀPʜʏ."
+* **CᴏʟᴏʀSᴘᴀᴄᴇ** is the ultimate manifestation of that pursuit.
 
 I developed two models as examples and proofs-of-concept: The *CᴏʟᴏʀSᴘᴀᴄᴇ Cᴀʟɪᴄᴏ Mᴏᴅᴇʟ* and the *CᴏʟᴏʀSᴘᴀᴄᴇ Cᴏᴀʟᴇꜱᴄᴇɴᴄᴇ Mᴏᴅᴇʟ*
 
