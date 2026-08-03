@@ -1,16 +1,12 @@
 # CᴏʟᴏʀSᴘᴀᴄᴇ
 
-**ColorSpace is a framework for developing crypto-stego systems, ciphers, codec models, and document provenance models.**
+**CᴏʟᴏʀSᴘᴀᴄᴇ** is a framework for developing crypto-steganography systems, ciphers, and document provenance models. As the logical progression of concrete poetry, it involves moving beyond visible text to hide text in the empty spaces of a document.
 
-* My life’s work involves increasing the positive impacts of existing text in human lives.
-* I call the art of doing so "ꜱᴄʀɪʙTᴏɢʀᴀPʜʏ."
-* **CᴏʟᴏʀSᴘᴀᴄᴇ** is the ultimate manifestation of that pursuit.
+**What it does:**
+The spaces in rich-text documents have formatting properties like font colors and text gradients, even though they are invisible to the reader. CᴏʟᴏʀSᴘᴀᴄᴇ involves translating messages into color values and applying them to the spaces between visible words, leaving the original document visibly unchanged.
 
-I developed two models as examples and proofs-of-concept: The *CᴏʟᴏʀSᴘᴀᴄᴇ Cᴀʟɪᴄᴏ Mᴏᴅᴇʟ* and the *CᴏʟᴏʀSᴘᴀᴄᴇ Cᴏᴀʟᴇꜱᴄᴇɴᴄᴇ Mᴏᴅᴇʟ*
-
-You can apply these models manually using the tables in the PDF, but it's a lot more fun and easier using the VBA terminal.
-
-**I hope you enjoy this fun new way of hiding up to 117 characters in a single space.**
+I developed the **Coalescence Model** as a proof-of-concept that enables users to compress and hide up to 117 characters inside a *single* invisible space.
+You can explore the manual mechanics in the [CᴏʟᴏʀSᴘᴀᴄᴇ whitepaper](ColorSpace.pdf), but it is much faster to use the included VBA terminal that automates the Coalescence model. I built it in VBA because it’s the only programming language I know, but the framework should be useable in other languages.
 
 ![ColorSpace VBA Terminal Preview](vba/ColorSpaceVBAterminal_screenshot.png)
 
