@@ -1,4 +1,5 @@
 # CᴏʟᴏʀSᴘᴀᴄᴇ
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21840969.svg)](https://doi.org/10.5281/zenodo.21840969)
 
 **CᴏʟᴏʀSᴘᴀᴄᴇ** is a framework for developing crypto-steganography systems, ciphers, and document provenance models. As the logical progression of concrete poetry, it involves moving beyond visible text to hide text in the empty spaces of a document.
 
@@ -62,3 +63,22 @@ This project uses dual licensing:
 If this project added some fun and color to your life, consider tossing a coffee my way to support ongoing development!
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/silvercalligrapher)
+
+---
+
+## Citation
+
+If you use CᴏʟᴏRЅPАCЕ or the Calico or Coalescence model in your research, please cite the whitepaper:
+
+CʜʀᴏɴɪᴄRʜʏɴᴏ. (2026). *ColorSpace: A framework for developing cryptostego systems*. Zenodo. https://doi.org/10.5281/zenodo.21840969
+
+```bibtex
+@techreport{chronicrhyno_2026_21840969,
+  author      = {CʜʀᴏɴɪᴄRʜʏɴᴏ},
+  title       = {{ColorSpace: A Framework for Developing CryptoStego Systems}},
+  institution = {Zenodo},
+  year        = {2026},
+  type        = {Whitepaper},
+  doi         = {10.5281/zenodo.21840969},
+  url         = {[https://doi.org/10.5281/zenodo.21840969](https://doi.org/10.5281/zenodo.21840969)}
+}
