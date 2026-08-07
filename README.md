@@ -68,7 +68,7 @@ If this project added some fun and color to your life, consider tossing a coffee
 
 ## Citation
 
-If you use CᴏʟᴏRЅPАCЕ or the Calico or Coalescence model in your research, please cite the whitepaper:
+If you use CᴏʟᴏʀSᴘᴀᴄᴇ or the Calico or Coalescence model in your research, please cite the whitepaper:
 
 CʜʀᴏɴɪᴄRʜʏɴᴏ. (2026). *ColorSpace: A framework for developing cryptostego systems*. Zenodo. https://doi.org/10.5281/zenodo.21840969
 
